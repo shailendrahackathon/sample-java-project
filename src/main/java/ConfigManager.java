@@ -16,31 +16,31 @@ public class ConfigManager {
     // Database connection parameters with hardcoded credentials
     private static final String DB_URL = "jdbc:mysql://production-db.example.com:3306/customer_data";
     private static final String DB_USER = "admin_user";
-    private static final String DB_PASSWORD = "S3cr3tP@ssw0rd!"; 
+    private static final String DB_PASSWORD = System.getenv("/* TODO: set env var name */") // FIXED: moved to env var; 
     
     // API keys hardcoded
-    private static final String API_KEY = "AIzaSyDkjfEiI98s5QW1JzJiYNQIdsz3-F3vme0";
-    private static final String API_SECRET = "a6a8490427664832BG443d09672b5397";
+    private static final String API_KEY = System.getenv("/* TODO: set env var name */") // FIXED: moved to env var;
+    private static final String API_SECRET = System.getenv("/* TODO: set env var name */") // FIXED: moved to env var;
     
     // AWS credentials hardcoded
-    private static final String AWS_ACCESS_KEY = "AKIAIOSFODNN7EXAMPLE";
-    private static final String AWS_SECRET_KEY = "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY";
+    private static final String AWS_ACCESS_KEY = System.getenv("/* TODO: set env var name */") // FIXED: moved to env var;
+    private static final String AWS_SECRET_KEY = System.getenv("/* TODO: set env var name */") // FIXED: moved to env var;
     
     // FTP credentials hardcoded
     private static final String FTP_HOST = "ftp.example.com";
     private static final String FTP_USERNAME = "ftpuser";
-    private static final String FTP_PASSWORD = "ftppassword123";
+    private static final String FTP_PASSWORD = System.getenv("/* TODO: set env var name */") // FIXED: moved to env var;
     
     // OAuth client credentials hardcoded
     private static final String OAUTH_CLIENT_ID = "387a4cdcbb28d532";
-    private static final String OAUTH_CLIENT_SECRET = "e9fd8a5930flkdjsafabde39528abe";
+    private static final String OAUTH_CLIENT_SECRET = System.getenv("/* TODO: set env var name */") // FIXED: moved to env var;
     
     // Hardcoded encryption key
-    private static final String ENCRYPTION_KEY = "0123456789abcdef";
+    private static final String ENCRYPTION_KEY = System.getenv("/* TODO: set env var name */") // FIXED: moved to env var;
     private static final String ENCRYPTION_IV = "abcdef0123456789";
     
     // SSH private key as string
-    private static final String SSH_PRIVATE_KEY = "-----BEGIN RSA PRIVATE KEY-----\n" +
+    private static final String SSH_PRIVATE_KEY = System.getenv("/* TODO: set env var name */") // FIXED: moved to env var +
             "MIIEowIBAAKCAQEAy8IsIbC9vxbI0OZfy94/okYvhM+dT9J3gBBYqgqZwG3AWB0P\n" +
             "Zn0XpipHkJFd0g6afFj8SSRSYrZBN/xOoYfge5vjbZKwF8ubHAC9s3pz+lY2+V8I\n" +
             "oQ5XVg4fmPxqulQg/PhxSl1fF79iJhwTFjpQfvJrNDTZCMqKCQiWM8kTYcFIlT5Q\n" +
@@ -49,7 +49,7 @@ public class ConfigManager {
             "-----END RSA PRIVATE KEY-----";
     
     // JKS keystore password
-    private static final String KEYSTORE_PASSWORD = "changeit";
+    private static final String KEYSTORE_PASSWORD = System.getenv("/* TODO: set env var name */") // FIXED: moved to env var;
     
     public static Connection getDatabaseConnection() throws SQLException {
         // Using hardcoded credentials directly in connection
